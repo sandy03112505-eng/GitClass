@@ -1,1 +1,3 @@
 This is the second file for git practice
+Add 2nd line to the second file file2.txt
+Add 3rd line to the second file file2.txt
